@@ -15,6 +15,12 @@
 
 An Uzbek-language Telegram bot combining several independent modules behind one `/ai`-style interface: conversational chat, voice-message transcription, image captioning, text analysis, mood-based music recommendation, a daily planner, and per-user memory.
 
+## Demo
+
+![Architecture](docs/architecture/system.svg)
+
+No screenshots, GIF, or video for this repository: this bot's entire interface is Telegram's own chat client, not a web page — there is no browser-renderable UI an automated agent can screenshot, and testing it live would require running with a real bot token against the actual Telegram API (out of scope for a docs-only pass, and the token needs rotation before this repo is even published — see Security below). The architecture diagram above documents the real module structure instead.
+
 ## Features
 
 - **Chat** (`modules/ai_chat.py`): lazy-loads `microsoft/DialoGPT-small`; falls back to a small set of scripted responses if the model can't load

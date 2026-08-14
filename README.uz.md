@@ -15,6 +15,12 @@
 
 Bir nechta mustaqil modulni birlashtirgan o'zbek tilidagi Telegram bot: suhbat, ovozli xabarni matnga o'tkazish, rasmga izoh, matn tahlili, kayfiyatga qarab musiqa tavsiyasi, kunlik reja va foydalanuvchi bo'yicha xotira.
 
+## Demo
+
+![Arxitektura](docs/architecture/system.svg)
+
+Bu repo uchun skrinshot, GIF yoki video yo'q: bu botning butun interfeysi Telegram'ning o'z chat mijozi, veb-sahifa emas — avtomatlashtirilgan agent skrinshot qila oladigan brauzerda render qilinadigan UI yo'q, va uni jonli sinash haqiqiy bot tokeni bilan haqiqiy Telegram API'ga qarshi ishga tushirishni talab qiladi (faqat hujjatlashtirish o'tishi doirasidan tashqarida, va bu repo nashr qilinishidan oldin token almashtirilishi kerak — pastdagi Xavfsizlik bo'limiga qarang). Yuqoridagi arxitektura diagrammasi haqiqiy modul strukturasini hujjatlashtiradi.
+
 ## Xususiyatlar
 
 - **Chat** (`modules/ai_chat.py`): `microsoft/DialoGPT-small`ni lazy-load qiladi; yuklanmasa kichik skriptlangan javoblarga qaytadi
