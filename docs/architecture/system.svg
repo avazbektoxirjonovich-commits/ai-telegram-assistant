@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0B6E75"/>
+    </marker>
+  </defs>
+  <rect width="700" height="400" fill="#FFFFFF"/>
+  <text x="350" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#16212C">AI Telegram Assistant — Architecture</text>
+
+  <rect x="250" y="56" width="200" height="44" rx="10" fill="#F4F5F2" stroke="#DCE0DA"/>
+  <text x="350" y="83" text-anchor="middle" font-size="12" fill="#16212C" font-weight="600">Telegram update</text>
+  <line x1="350" y1="100" x2="350" y2="132" stroke="#0B6E75" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="220" y="132" width="260" height="44" rx="10" fill="#F4F5F2" stroke="#DCE0DA"/>
+  <text x="350" y="159" text-anchor="middle" font-size="12" fill="#16212C" font-weight="600">aiogram Dispatcher</text>
+  <line x1="350" y1="176" x2="350" y2="208" stroke="#0B6E75" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="80" y="208" width="540" height="88" rx="10" fill="#DCEEEE" stroke="#0B6E75"/>
+  <text x="350" y="230" text-anchor="middle" font-size="12" fill="#16212C" font-weight="600">modules/</text>
+  <text x="350" y="250" text-anchor="middle" font-size="10" fill="#55606B">ai_chat (DialoGPT)  ·  image_analysis (BLIP)  ·  voice_analysis (speech_recognition)</text>
+  <text x="350" y="266" text-anchor="middle" font-size="10" fill="#55606B">text_analysis  ·  music_recommendation  ·  planner  ·  memory_system</text>
+  <text x="350" y="284" text-anchor="middle" font-size="9" fill="#93590A">each ML module: try real model load → fall back to rules on failure</text>
+
+  <line x1="350" y1="296" x2="350" y2="328" stroke="#0B6E75" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="260" y="328" width="180" height="44" rx="10" fill="#122029" stroke="#0B6E75"/>
+  <text x="350" y="355" text-anchor="middle" font-size="12" fill="#FFFFFF" font-weight="600">SQLite</text>
+</svg>

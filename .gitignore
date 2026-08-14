@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+venvrg/
+.venv/
+
+# Environment
+.env
+
+# Runtime data — user-uploaded voice/image files, local DB
+data/
+model_cache/
+logs/
+*.log
